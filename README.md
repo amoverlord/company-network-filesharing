@@ -5,13 +5,30 @@
 <h1>Scenario: Company Directory with Network and File Sharing</h1>
 <p>This project simulates an imaginary company starting its first network. I'll be using the resources built from here to complete the scenario. I built a domain controller and domain-joined Windows 11 client, then practiced OUs, users and groups, Group Policy, account lockouts, file share permissions, and troubleshooting with PowerShell and event logs. </p>
 
-- 1
-- 2
-- 3
+- Built the structure that everything else depends on.
+- Managed many "computers" from one place
+- Practiced common help desk tickets and the security events behind them
+- Organized security groups into a real access-control scenario and built a repeatable troubleshooting method.
 <br />
 
 
 <h2>Enviroments and Technologies</h2>
+
+- Microsoft Azure (Virtual Machines/Compute)
+- Remote Desktop
+- Active Directory Domain Services
+- PowerShell
+  
 <h2>Operating Systems Used</h2>
+
+- Windows Server 2022
+- Windows 11 Pro
+
 <h2>What I Did</h2>
+
+- Organizing the Directory and Provisioning Users
+- Group Policy and Remote Desktop Administration
+- Account Lockouts, Password Resets, and Security Logs
+- File Shares, Permissions, and Troubleshooting
+
 <h2>Deployment and Configuration Steps</h2>
