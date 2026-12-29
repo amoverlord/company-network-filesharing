@@ -64,7 +64,7 @@
   <img width="947" height="677" alt="gpotest1" src="https://github.com/user-attachments/assets/cd1082ea-83ac-407c-941b-d9e55c26b181" />
   <img width="1491" height="975" alt="whoamiSuccessReport " src="https://github.com/user-attachments/assets/f0207b15-e668-4432-8dbd-dae3090820fa" />
 </p>
-<p>To confirm a standard user can RDP to Client-1, a GPO lab test message was configured when a user signed on to Client-1. After a successful login as Taylor Reed, I ran the command prompt "whoami /groups" to confirm the session was as a standard user in RDP. </p>
+<p>To confirm a standard user can RDP to Client-1, I configured a GPO lab test message that displayed when a user signed on to Client-1. After successfully logging in as Taylor Reed, I ran the command prompt "whoami /groups" to confirm the session was running as a standard user in RDP. </p>
 <br />
 
 
