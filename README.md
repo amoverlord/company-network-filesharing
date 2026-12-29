@@ -47,8 +47,26 @@
 <p>
   <img width="1142" height="522" alt="powerBulkProvision" src="https://github.com/user-attachments/assets/18b35064-70c4-45ed-a57f-20f1bf1d5d93" />
 </p>
-<p> A total of 3 more individual accounts were created.</p>
+<p> A total of 3 more individual accounts were created. Each "employee" was organized into the OU group for _EMPLOYEES.</p>
 <br />
+
+<p>
+  <img width="1006" height="687" alt="gpoLinked" src="https://github.com/user-attachments/assets/2d5426b6-8732-43e1-a2b6-79e6870a6e60" />
+</p>
+<p>GPO-Client-Workstations was created and is links to _CLIENTS OU</p>
+
+<p>
+  <img width="797" height="615" alt="confirmedUsers" src="https://github.com/user-attachments/assets/7ee69613-97a3-4ead-80dd-d7dc3efcc31d" />
+</p>
+<p>These are the confirmed users who have no admin authorization, and they can RDP to Client-1 via GG-RemoteDesktopUsers membership.</p>
+
+<p>
+  <img width="947" height="677" alt="gpotest1" src="https://github.com/user-attachments/assets/cd1082ea-83ac-407c-941b-d9e55c26b181" />
+  <img width="1491" height="975" alt="whoamiSuccessReport " src="https://github.com/user-attachments/assets/f0207b15-e668-4432-8dbd-dae3090820fa" />
+</p>
+<p>To confirm a standard user can RDP to Client-1, a GPO lab test message was configured when a user signed on to Client-1. After a successful login as Taylor Reed, I ran the command prompt "whoami /groups" to confirm the session was as a standard user in RDP. </p>
+<br />
+
 
 
 
