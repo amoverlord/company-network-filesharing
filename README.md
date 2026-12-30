@@ -105,6 +105,11 @@
 - GG-Files-HR-RW
 - GG-Files-HR-RO
 
-<p>I then added an employee to each of these groups.</p>
+<p>I then added an employee to each group.</p>
+
+<p><img width="1025" height="642" alt="hrPermissions" src="https://github.com/user-attachments/assets/5c23c4c3-028b-41f8-804e-555df9cac55d" />
+</p>
+<p>The HR folder NTFS permission was configured as follows:</p>
+
 
 
