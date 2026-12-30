@@ -68,7 +68,7 @@
 <br />
 
 <p>
-  Next, is the troubleshooting segment of basic help desk work. Starting out with someone being locked out.
+  Next is the troubleshooting segment of basic help desk work. Starting with someone being locked out.
 </p>
 <br />
 
@@ -78,11 +78,11 @@
 <p>I learned what the lockout threshold was using the command "Get-ADDefaultDomainPasswordPolicy".</p>
 <p><img width="687" height="180" alt="taylorLockOut" src="https://github.com/user-attachments/assets/52b21804-2e11-4f1e-a83f-79392752a949" />
 </p>
-<p>Knowing this allows me to purposly lockout a local user in the network. As a walkthrouh, I'd verify the users identity using the proper company process of verification.</p>
+<p>Knowing this allows me to purposely lock out a local user on the network. As a walkthrough, I'd verify the user's identity using the proper company process of verification.</p>
 <p><img width="1143" height="550" alt="Screenshot 2026-10-05 102411" src="https://github.com/user-attachments/assets/fd2e1837-500c-48eb-b2c0-078445ecc0c3" />
 </p>
 
-<p>The lockout shows up in AD and Event Viewer. I would then need to review authentication events and find the likely source of the bad logins.Turns out it was a common case of forgetting their password. A minimum fix that requires me to unlock the account , and allow for a password reset.</p>
+<p>The lockout shows up in AD and Event Viewer. I would then need to review authentication events and find the likely source of the bad logins. Turns out it was a common case of forgetting their password. A minimum fix that requires me to unlock the account and allow for a password reset.</p>
 
 <p><img width="950" height="442" alt="newLockoutPolicy" src="https://github.com/user-attachments/assets/aef4f9ce-ee79-4dfc-9318-a2ecdf0f090a" />
 </p>
@@ -90,11 +90,21 @@
 
 <p><img width="970" height="142" alt="resolvedLockout" src="https://github.com/user-attachments/assets/b297e1e8-6b3e-43f1-bfd8-5e393b36ce1a" />
 </p>
-<p>Before finishing, I recieved confirmation the account works after remediation. The next action would be to notify the user aboout the situation and prompt them to input a new password.</p>
+<p>Before finishing, I received confirmation that the account works after remediation. The next action would be to notify the user about the situation and prompt them to input a new password.</p>
 <br />
 <br />
 
-<p></p>
+<p> The last scenario is to create restricted folders for specific departments. I'll set the Share permissions and NTFS permissions, which will place locks on the shared folder. </p>
+<br />
 
+<p><img width="1002" height="676" alt="securityGoups" src="https://github.com/user-attachments/assets/6acd9331-42ee-41a9-9c35-4f25f33ac615" />
+</p>
+<p>I created an HR shared folder on DC-1 and set NTFS permissions for the following security groups: 
+ </p>
+ 
+- GG-Files-HR-RW
+- GG-Files-HR-RO
+
+<p>I then added an employee to each of these groups.</p>
 
 
